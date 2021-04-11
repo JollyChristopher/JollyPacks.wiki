@@ -10,22 +10,29 @@ Ore Exchange lets you convert Ore Blocks from being embedded in one type of ston
 ![Coal Ore + Stone = Deepslate Coal Ore](./images/ore_exchange/ore_coal_deepslate.PNG)
 
 ## Copper Ore
-TODO: ADD IMAGES
+![Deepslate Copper Ore + Stone = Copper Ore](./images/ore_exchange/ore_copper_stone.PNG)
+![Copper Ore + Stone = Deepslate Copper Ore](./images/ore_exchange/ore_copper_deepslate.PNG)
 
 ## Diamond Ore
-TODO: ADD IMAGES
+![Deepslate Diamond Ore + Stone = Diamond Ore](./images/ore_exchange/ore_diamond_stone.PNG)
+![Diamond Ore + Stone = Deepslate Diamond Ore](./images/ore_exchange/ore_diamond_deepslate.PNG)
 
 ## Emerald Ore
-TODO: ADD IMAGES
+![Deepslate Emerald Ore + Stone = Emerald Ore](./images/ore_exchange/ore_emerald_stone.PNG)
+![Emerald Ore + Stone = Deepslate Emerald Ore](./images/ore_exchange/ore_emerald_deepslate.PNG)
 
 ## Gold Ore
-TODO: ADD IMAGES
+![Deepslate Gold Ore + Stone = Gold Ore](./images/ore_exchange/ore_gold_stone.PNG)
+![Gold Ore + Stone = Deepslate Gold Ore](./images/ore_exchange/ore_gold_deepslate.PNG)
 
 ## Iron Ore
-TODO: ADD IMAGES
+![Deepslate Iron Ore + Stone = Iron Ore](./images/ore_exchange/ore_iron_stone.PNG)
+![Iron Ore + Stone = Deepslate Iron Ore](./images/ore_exchange/ore_iron_deepslate.PNG)
 
 ## Lapis Ore
-TODO: ADD IMAGES
+![Deepslate Lapis Ore + Stone = Lapis Ore](./images/ore_exchange/ore_lapis_stone.PNG)
+![Lapis Ore + Stone = Deepslate Lapis Ore](./images/ore_exchange/ore_lapis_deepslate.PNG)
 
 ## Redstone Ore
-TODO: ADD IMAGES
+![Deepslate Redstone Ore + Stone = Redstone Ore](./images/ore_exchange/ore_redstone_stone.PNG)
+![Redstone Ore + Stone = Deepslate Redstone Ore](./images/ore_exchange/ore_redstone_deepslate.PNG)
