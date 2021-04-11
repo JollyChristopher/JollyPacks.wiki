@@ -6,8 +6,8 @@ Ore Exchange lets you convert Ore Blocks from being embedded in one type of ston
 [v1.0.0](https://github.com/halemaster/JollyPacks/releases/tag/ore_exchange-v1.0.0): Initial release, contains Stone and Deepstone conversion
 
 ## Coal Ore
-![Deepslate Coal Ore + Stone = Coal Ore](./images/ore_exchange/ore_coal_stone.png)
-![Coal Ore + Stone = Deepslate Coal Ore](./images/ore_exchange/ore_coal_deepslate.png)
+![Deepslate Coal Ore + Stone = Coal Ore](./images/ore_exchange/ore_coal_stone.PNG)
+![Coal Ore + Stone = Deepslate Coal Ore](./images/ore_exchange/ore_coal_deepslate.PNG)
 
 ## Copper Ore
 TODO: ADD IMAGES
