@@ -12,5 +12,6 @@ The Rabbit Pen is a small pen containing some rabbits, with a Rabbit Tender sell
 
 ![The Rabbit Pen is a beautiful small structure](./images/bloomin_town/rabbit_pen.png)
 
-TODO: add in recipe!
-TODO: add in list of sales!
+![Rabbit Pen Recipe: 8 Oak Log | 16 Oak Log | 8 Oak Log | 16 Carrot | Building Permit | 4 Rabbit Hide | 2 Stone | 4 Stone | 2 Stone](./images/bloomin_town/rabbit_pen_recipe.PNG)
+
+![Rabbit Tender Trades: 10 Raw Rabbit = 2 Gold Ingot | 4 Gold Ingot = 8 Rabbit Hide | 4 Gold Ingot = 1 Rabbit Foot | 4 Gold Ingot = 5 Cooked Rabbit | 3 Gold Ingot = 1 Rabbit Stew | 16 Carrot = 2 Gold Ingot | 20 Dandelion = 1 Gold Ingot](./images/bloomin_town/rabbit_trades.PNG)
