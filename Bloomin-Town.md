@@ -6,6 +6,8 @@ Bloomin' Town is an addon for the [New in Town](https://www.planetminecraft.com/
 
 # Releases
 
+* [v0.2.0](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v0.2.0): Initial release of Bloomin Town, allowing you to build a Rabbit Pen
+
 ## Rabbit Pen
 
 ![The Rabbit Pen is a beautiful small structure](./images/bloomin_town/rabbit_pen.png)
