@@ -3,6 +3,7 @@
 Ore Exchange lets you convert Ore Blocks from being embedded in one type of stone into another. Currently, only Deepslate and Stone Ore Blocks are in the game, but if others are implemented, I'll update the pack to include those as well. Simply combine the Ore Block with the stone type you want to convert to in a Crafting Grid, and you'll get the Ore Block of that stone type. This means there is a little bit of a loss of 1 block of that stone material, but this is a rather small loss. Since it is just Ore for Ore, there is no gain in terms of game balance.
 
 # Releases
+[v1.0.1](https://github.com/halemaster/JollyPacks/releases/tag/ore_exchange-v1.0.1): Added in new Advancement signifying the installed pack
 [v1.0.0](https://github.com/halemaster/JollyPacks/releases/tag/ore_exchange-v1.0.0): Initial release, contains Stone and Deepstone conversion
 
 ## Coal Ore
