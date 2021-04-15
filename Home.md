@@ -4,3 +4,5 @@ Jolly Packs are made by me, JollyChristopher (or halemaster, whichever). These a
 
 ## The Packs
 ![Ore Exchange Logo](./images/ore_exchange/logo_ore_exchange.png)[Ore Exchange](./Ore-Exchange): This pack allows you to convert Ore Blocks of various stone types into other stone types. Currently only Deepslate and Stone are in game, so those are the ones you can exchange.
+
+![Bloomin Town Logo](./images/bloomin_town/flower.png)[Bloomin Town](./Bloomin-Town): This pack is an addon to [New in Town](https://www.planetminecraft.com/data-pack/new-in-town-a-settler-s-experience-data-pack/) that adds Spring Themed buildings into the pack.
