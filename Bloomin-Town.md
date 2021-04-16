@@ -6,6 +6,7 @@ Bloomin' Town is an addon for the [New in Town](https://www.planetminecraft.com/
 
 # Releases
 
+* [v0.4.0](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v0.4.0): Added Flower Shop! And an uninstall function.
 * [v0.2.0](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v0.2.0): Initial release of Bloomin Town, allowing you to build a Rabbit Pen
 
 ## Rabbit Pen
@@ -19,3 +20,23 @@ The Rabbit Pen is a small pen containing some rabbits, with a Rabbit Tender sell
 
 ### The Rabbit Tender's Trades
 ![Rabbit Tender Trades: 10 Raw Rabbit = 2 Gold Ingot | 4 Gold Ingot = 8 Rabbit Hide | 4 Gold Ingot = 1 Rabbit Foot | 4 Gold Ingot = 5 Cooked Rabbit | 3 Gold Ingot = 1 Rabbit Stew | 16 Carrot = 2 Gold Ingot | 20 Dandelion = 1 Gold Ingot](./images/bloomin_town/rabbit_trades.PNG)
+
+## Flower Shop
+
+![The Flower Shop has a small flower garden](./images/bloomin_town/flower_shop.png)
+
+The Flower Shop has a Florist who sells flowers and bonemeal. Additionally, there is a small flower pot garden outside, where things potted in the plants will spread to nearby empty pots each day. It is made with Oak Logs, Dandelions, Poppies, Flower Pots, Bricks, and Stone.
+
+### The Flower Shop Recipe
+![Flower Shop Recipe: 8 Dandelion | 32 Oak Log | 8 Poppy | 4 Flower Pot | Building Permit | 4 Flower Pot | 2 Stone | 8 Bricks | 2 Stone](./images/bloomin_town/flower_shop_recipe.PNG)
+
+### The Florist's Trades
+![Florist Trades: 1 Gold Ingot = 10 Dandelion | 1 Gold Ingot = 10 Poppy | 1 Gold Ingot = 10 Blue Orchid | 1 Gold Ingot = 10 Allium | 1 Gold Ingot = 10 Azure Bluet | 1 Gold Ingot = 10 Red Tulip | 1 Gold Ingot = 10 Orange Tulip](./images/bloomin_town/flower_trades_1.PNG)
+![Florist Trades Cont'd: 1 Gold Ingot = 10 White Tulip | 1 Gold Ingot = 10 Pink Tulip | 1 Gold Ingot = 10 Oxeye Daisy | 1 Gold Ingot = 10 Cornflower | 1 Gold Ingot = 10 Lily of the Valley | 1 Gold Ingot = 5 Sunflower | 1 Gold Ingot = 5 Lilac](./images/bloomin_town/flower_trades_2.PNG)
+![Florist Trades Cont'd: 1 Gold Ingot = 5 Rose Bush | 1 Gold Ingot = 5 Peony | 1 Gold Ingot = 2 Bone Meal](./images/bloomin_town/flower_trades_3.PNG)
+
+### The Flower Garden
+The mechanics of the flower garden are a little complex and explained in detail here.
+1. Every space within the fenced off area can grow filled pots to empty pots next to them. Even spaces that have no pots can have pots added!
+1. The spaces can spread to pots OUTSIDE of the fenced in area if they are adjacent, but those pots cannot spread back!
+1. Run bloomin_town:uninstall at your peril! Uninstall will remove the entities that cause the garden to work, and it will be permanently broken! Only run this function if you are sure you are done with Bloomin Town (do NOT run on update!)
