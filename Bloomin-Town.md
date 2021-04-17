@@ -5,7 +5,7 @@
 Bloomin' Town is an addon for the [New in Town](https://www.planetminecraft.com/data-pack/new-in-town-a-settler-s-experience-data-pack/) datapack that adds new Spring Themed buildings for the Kingdoms section of the story. The buildings will help in gaining flowers, garden blocks, and drops from rabbits and bees.
 
 # Releases
-
+* [v0.4.0](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v0.7.0): Added Apiary that makes honey related products each day and has a beekeeper, as well as some hives and bees
 * [v0.4.0](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v0.4.0): Added Flower Shop! And an uninstall function.
 * [v0.2.0](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v0.2.0): Initial release of Bloomin Town, allowing you to build a Rabbit Pen
 
@@ -40,3 +40,24 @@ The mechanics of the flower garden are a little complex and explained in detail 
 1. Every space within the fenced off area can grow filled pots to empty pots next to them. Even spaces that have no pots can have pots added!
 1. The spaces can spread to pots OUTSIDE of the fenced in area if they are adjacent, but those pots cannot spread back!
 1. Run bloomin_town:uninstall at your peril! Uninstall will remove the entities that cause the garden to work, and it will be permanently broken! Only run this function if you are sure you are done with Bloomin Town (do NOT run on update!)
+
+## Apiary
+
+![The Apiary has a lot of sticky honey around](./images/bloomin_town/apiary.png)
+
+The Apiary has a Beekeeper who sells and buys honey related items, as well as a barrel that gets stocked with various bee related items each day. It is made with Oak Logs, Dandelions, Bee Hives and Honeycomb.
+
+### The Apiary Recipe
+![Flower Shop Recipe: 4 Oak Log | 8 Oak Log | 4 Oak Log | 4 Dandelion | Building Permit | 4 Dandelion | Bee Hive | 9 Honeycomb | Bee Hive](./images/bloomin_town/apiary_recipe.PNG)
+
+### The The Beekeeper's Trades
+![Florist Trades: 1 Gold Ingot = 1 Honey Bottle | 4 Gold Ingot = 1 Honey Block | 3 Honey Bottle = 1 Gold Ingot | 6 Honeycomb = 1 Gold Ingot | 2 Honeycomb Blocks = 2 Gold Ingot](./images/bloomin_town/beekeeper_trades.PNG)
+
+### The Bee Barrel
+The barrel at the Apiary will drop some items from the following list each day at noon, deposited directly into the barrel:
+* Honeycomb
+* Honey Bottle
+* Honeycomb Block
+* Honey Block
+* Bee Nest (the wild ones!)
+* Bee Spawn Egg
