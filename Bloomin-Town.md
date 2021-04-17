@@ -5,7 +5,7 @@
 Bloomin' Town is an addon for the [New in Town](https://www.planetminecraft.com/data-pack/new-in-town-a-settler-s-experience-data-pack/) datapack that adds new Spring Themed buildings for the Kingdoms section of the story. The buildings will help in gaining flowers, garden blocks, and drops from rabbits and bees.
 
 # Releases
-* [v0.4.0](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v0.7.0): Added Apiary that makes honey related products each day and has a beekeeper, as well as some hives and bees
+* [v0.7.0](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v0.7.0): Added Apiary that makes honey related products each day and has a beekeeper, as well as some hives and bees
 * [v0.4.0](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v0.4.0): Added Flower Shop! And an uninstall function.
 * [v0.2.0](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v0.2.0): Initial release of Bloomin Town, allowing you to build a Rabbit Pen
 
