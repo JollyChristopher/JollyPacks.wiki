@@ -5,6 +5,8 @@
 Bloomin' Town is an addon for the [New in Town](https://www.planetminecraft.com/data-pack/new-in-town-a-settler-s-experience-data-pack/) datapack that adds new Spring Themed buildings for the Kingdoms section of the story. The buildings will help in gaining flowers, garden blocks, and drops from rabbits and bees.
 
 # Releases
+* [v1.0.0](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v1.0.0): Added Greenhouse: This building has a gardener that trades garden related things, with different stock each day.
+Added a separate version for snapshots! If you install on the latest snapshot, your gardener will vary his choices with the new Lush Caves blocks!
 * [v0.7.0](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v0.7.0): Added Apiary that makes honey related products each day and has a beekeeper, as well as some hives and bees
 * [v0.4.0](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v0.4.0): Added Flower Shop! And an uninstall function.
 * [v0.2.0](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v0.2.0): Initial release of Bloomin Town, allowing you to build a Rabbit Pen
@@ -48,10 +50,10 @@ The mechanics of the flower garden are a little complex and explained in detail 
 The Apiary has a Beekeeper who sells and buys honey related items, as well as a barrel that gets stocked with various bee related items each day. It is made with Oak Logs, Dandelions, Bee Hives and Honeycomb.
 
 ### The Apiary Recipe
-![Flower Shop Recipe: 4 Oak Log | 8 Oak Log | 4 Oak Log | 4 Dandelion | Building Permit | 4 Dandelion | Bee Hive | 9 Honeycomb | Bee Hive](./images/bloomin_town/apiary_recipe.PNG)
+![Apiary Recipe: 4 Oak Log | 8 Oak Log | 4 Oak Log | 4 Dandelion | Building Permit | 4 Dandelion | Bee Hive | 9 Honeycomb | Bee Hive](./images/bloomin_town/apiary_recipe.PNG)
 
-### The The Beekeeper's Trades
-![Florist Trades: 1 Gold Ingot = 1 Honey Bottle | 4 Gold Ingot = 1 Honey Block | 3 Honey Bottle = 1 Gold Ingot | 6 Honeycomb = 1 Gold Ingot | 2 Honeycomb Blocks = 2 Gold Ingot](./images/bloomin_town/beekeeper_trades.PNG)
+### The Beekeeper's Trades
+![Beekeeper's Trades: 1 Gold Ingot = 1 Honey Bottle | 4 Gold Ingot = 1 Honey Block | 3 Honey Bottle = 1 Gold Ingot | 6 Honeycomb = 1 Gold Ingot | 2 Honeycomb Blocks = 2 Gold Ingot](./images/bloomin_town/beekeeper_trades.PNG)
 
 ### The Bee Barrel
 The barrel at the Apiary will drop some items from the following list each day at noon, deposited directly into the barrel:
@@ -61,3 +63,29 @@ The barrel at the Apiary will drop some items from the following list each day a
 * Honey Block
 * Bee Nest (the wild ones!)
 * Bee Spawn Egg
+
+## Greenhouse
+
+![The Greenhouse has a Gardener who sells the snippings from their garden](./images/bloomin_town/greenhouse.png)
+
+The Greenhouse is a very garden themed glass building, with a Gardener who sells plant items on a rotation every day. It is made with Glass, a Composter, Oak Leaves, and Stone.
+
+### The Greenhouse Recipe
+![Greenhouse Recipe: 4 Glass | 8 Glass | 4 Glass | Composter | Building Permit | 16 Oak Leaves | 2 Stone | 2 Stone | 2 Stone](./images/bloomin_town/greenhouse_recipe.PNG)
+
+### The Gardener's Trades
+The Gardener will change their trades every day at noon. They use the extra plant stuff from that day's work, so get it while it is fresh!
+Options include:
+* 5-10 of any leaves, bamboo, or sugar cane
+* 4-8 of carrots, potatoes, grass blocks, or vines
+* 3-6 of ferns, grass (items), or lily pads
+* 2-4 of podzol
+* 1-4 of beetroot seeds, tall grass, or large ferns
+
+If using the snapshot version, you'll also have access to:
+* 6-12 of moss blocks
+* 5-10 of either azalea leaves
+* 4-8 of glow berries
+* 3-6 of small dripleaf
+* 1-4 of either azalea bush, hanging roots, or big dripleaf
+* a spore blossom
