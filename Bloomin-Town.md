@@ -5,11 +5,15 @@
 Bloomin' Town is an addon for the [New in Town](https://www.planetminecraft.com/data-pack/new-in-town-a-settler-s-experience-data-pack/) datapack that adds new Spring Themed buildings for the Kingdoms section of the story. The buildings will help in gaining flowers, garden blocks, and drops from rabbits and bees.
 
 # Releases
+* [v2.0.1](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v2.0.1): Pack format is now updated to 1.18.2
+* [v2.0.0](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v2.0.0): Updated buildings to brand new buildings, with villagers that actually level up!
 * [v1.0.0](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v1.0.0): Added Greenhouse: This building has a gardener that trades garden related things, with different stock each day.
 Added a separate version for snapshots! If you install on the latest snapshot, your gardener will vary his choices with the new Lush Caves blocks!
 * [v0.7.0](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v0.7.0): Added Apiary that makes honey related products each day and has a beekeeper, as well as some hives and bees
 * [v0.4.0](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v0.4.0): Added Flower Shop! And an uninstall function.
 * [v0.2.0](https://github.com/JollyChristopher/JollyPacks/releases/tag/bloomin_town-v0.2.0): Initial release of Bloomin Town, allowing you to build a Rabbit Pen
+
+Everything beyond this point is outdated from v2.0.0!
 
 ## Rabbit Pen
 
